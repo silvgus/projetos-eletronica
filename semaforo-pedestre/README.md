@@ -28,5 +28,4 @@ Semáforo para carros e pedestres controlado por Arduino Uno, com botão para pe
 
 A travessia abre em todo ciclo, mesmo sem apertar o botão.
 
-## Status
-Simulado no Tinkercad, ainda não montado fisicamente.
+
