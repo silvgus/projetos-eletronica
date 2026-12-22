@@ -21,5 +21,4 @@ O pino 10 é configurado como saída e alterna entre HIGH e LOW a cada 1000 ms. 
 ## Como executar
 Abra o `blink.ino` na Arduino IDE, selecione a placa Arduino Uno e a porta, e faça o upload.
 
-## Status
-Simulado no Tinkercad, ainda não montado fisicamente.
+
