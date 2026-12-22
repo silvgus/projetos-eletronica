@@ -2,7 +2,7 @@
 
 Circuito que mede a luz ambiente com um LDR e controla um LED.
 
-![Circuito no Tinkercad](circuito.png)
+![Circuito no Tinkercad](luminosidade.png)
 
 ## Componentes
 - 1x Arduino Uno R3
