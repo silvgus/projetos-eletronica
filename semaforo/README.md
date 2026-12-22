@@ -25,5 +25,4 @@ Os catodos vão ao GND através dos resistores.
 2. Amarelo aceso por 2 segundos
 3. Vermelho aceso por 5 segundos
 
-## Status
-Simulado no Tinkercad, ainda não montado fisicamente.
+
