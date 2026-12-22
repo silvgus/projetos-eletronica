@@ -33,5 +33,4 @@ O sensor é energizado apenas durante a leitura, o que reduz a corrosão das has
 
 A leitura também aparece no Monitor Serial (9600 baud).
 
-## Status
-Simulado no Tinkercad, ainda não montado fisicamente. Em um sensor real, as faixas precisam ser calibradas.
+
