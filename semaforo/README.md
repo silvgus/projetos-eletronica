@@ -2,7 +2,7 @@
 
 Simulação de um semáforo com três LEDs controlados pelo Arduino.
 
-![Circuito no Tinkercad](circuito.png)
+![Circuito no Tinkercad](semaforo.png)
 
 ## Componentes
 - 1x Arduino Uno R3
