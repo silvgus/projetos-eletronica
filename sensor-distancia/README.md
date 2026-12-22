@@ -2,7 +2,7 @@
 
 Mede a distância com um HC-SR04 e alerta a aproximação com quatro LEDs e um buzzer, como um sensor de estacionamento.
 
-![Circuito no Tinkercad](circuito.png)
+![Circuito no Tinkercad](sensor.png)
 
 ## Componentes
 - 1x Arduino Uno R3
